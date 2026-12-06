@@ -1,12 +1,14 @@
 
 import { Code2 } from 'lucide-react';
 
+const baseUrl = import.meta.env.BASE_URL;
+
 const projects = [
   {
     number: '01',
     title: 'Sistem Buku Tamu Digital',
     category: 'Web Application',
-    image: '/images/projects/Buku-Tamu.png',
+    image: `${baseUrl}images/projects/Buku-Tamu.png`,
     description:
       'Perancangan dan pengembangan sistem buku tamu digital untuk membantu pengelolaan data kunjungan, pelayanan tamu, serta administrasi di MAN 2 Surakarta.',
     technologies: ['JavaScript', 'Next.js', 'MySQL/Spreadsheet', 'Tailwind CSS'],
@@ -16,7 +18,7 @@ const projects = [
     number: '02',
     title: 'Sistem Informasi KulinerTerdekat',
     category: 'Web Application',
-    image: '/images/projects/Kuliner-Terdekat.png',
+    image: `${baseUrl}images/projects/Kuliner-Terdekat.png`,
     description:
       'Pengembangan sistem informasi berbasis web untuk mengelola dan menyajikan informasi kuliner, restoran, menu, serta data pendukung kepada pengguna.',
     technologies: ['PHP', 'Laravel', 'MySQL', 'Bootstrap'],
