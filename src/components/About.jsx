@@ -26,10 +26,18 @@ export default function About() {
             </h3>
 
             <p>
-              Saya merupakan mahasiswa Program Studi Sistem Informasi
-              di Universitas Duta Bangsa Surakarta. Saya memiliki
-              ketertarikan pada teknologi informasi, pengembangan
+              Saya merupakan mahasiswa Program Studi Sistem Informasi di 
+              Universitas Duta Bangsa Surakarta yang memiliki ketertarikan 
+              besar pada bidang teknologi informasi, khususnya pengembangan 
               website, pengelolaan data, dan administrasi digital.
+              Saya senang mempelajari hal-hal baru di bidang teknologi serta 
+              mengembangkan kemampuan dalam pemrograman, desain antarmuka, dan 
+              pengelolaan sistem informasi. Saya juga memiliki semangat untuk 
+              terus meningkatkan keterampilan, mengasah kemampuan berpikir logis, 
+              serta mengembangkan solusi digital yang efektif dan bermanfaat.
+              Melalui berbagai kegiatan pembelajaran dan proyek, saya berusaha memperluas 
+              pengalaman, meningkatkan kreativitas, serta mempersiapkan diri untuk menghadapi 
+              perkembangan teknologi di dunia kerja.
             </p>
 
             <p>
