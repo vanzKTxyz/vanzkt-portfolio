@@ -37,7 +37,7 @@ export default function About() {
               serta mengembangkan solusi digital yang efektif dan bermanfaat.
               Melalui berbagai kegiatan pembelajaran dan proyek, saya berusaha memperluas 
               pengalaman, meningkatkan kreativitas, serta mempersiapkan diri untuk menghadapi 
-              perkembangan teknologi di dunia kerja.
+              perkembangan teknologi di dunia kerja saat ini.
             </p>
 
             <p>
