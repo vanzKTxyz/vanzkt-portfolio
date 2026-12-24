@@ -78,7 +78,7 @@ export default function About() {
 
               <div>
                 <h4>Tujuan Karier</h4>
-                <p>System Analyst & Web Developer</p>
+                <p>Web Developer & System Analyst</p>
                 <span>Continuous Learning</span>
               </div>
             </div>
